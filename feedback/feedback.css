@@ -1,0 +1,442 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F5EBDD;
+    color: #382820;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVIGATION */
+.navbar {
+    background-color: #382820;
+    min-height: 105px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #C58A58;
+}
+
+.logo {
+    color: #F5EBDD;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #C58A58;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.navbar nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 8px 0;
+    position: relative;
+}
+
+.navbar nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #C58A58;
+    bottom: 0;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #C58A58;
+}
+
+.navbar nav a:hover::after,
+.navbar nav a.active::after {
+    width: 100%;
+}
+
+/* COMMON HEADINGS */
+.eyebrow {
+    color: #795548;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    color: #382820;
+}
+
+/* HERO SECTION */
+.feedback-hero {
+    text-align: center;
+    padding: 65px 7%;
+    background-color: #F5EBDD;
+}
+
+.feedback-hero h1 {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.hero-description {
+    color: #795548;
+    line-height: 1.7;
+    max-width: 580px;
+    margin: auto;
+}
+
+/* 1. REVIEWS SECTION */
+.reviews-section {
+    background-color: #FFFFFF;
+    padding: 65px 7%;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.review-card {
+    background-color: #F5EBDD;
+    padding: 28px;
+    border-top: 3px solid #C58A58;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(56, 40, 32, 0.12);
+}
+
+.rating {
+    color: #C58A58;
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.review-text {
+    color: #382820;
+    font-size: 15px;
+    line-height: 1.7;
+    font-style: italic;
+    margin-bottom: 18px;
+}
+
+.review-card h4 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 4px;
+}
+
+.review-item {
+    color: #795548;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* 2. SHARE EXPERIENCE FORM */
+.share-section {
+    padding: 65px 7%;
+    background-color: #F5EBDD;
+}
+
+.feedback-form {
+    max-width: 750px;
+    margin: auto;
+    background-color: #FFFFFF;
+    padding: 35px;
+    border: 1px solid #E9D8C5;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 13px;
+    color: #382820;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px 14px;
+    border: 1px solid #C58A58;
+    background-color: #F5EBDD;
+    color: #382820;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #382820;
+}
+
+.submit-btn {
+    background-color: #C58A58;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    margin: 10px auto 0;
+}
+
+.submit-btn:hover {
+    background-color: #795548;
+}
+
+/* 3. GET IN TOUCH SECTION */
+.contact-section {
+    background-color: #FFFFFF;
+    padding: 65px 7%;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.contact-card {
+    background-color: #F5EBDD;
+    padding: 28px;
+    text-align: center;
+    border-bottom: 2px solid #C58A58;
+}
+
+.contact-card h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 14px;
+    color: #382820;
+}
+
+.contact-card p {
+    font-size: 14px;
+    color: #795548;
+    line-height: 1.7;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.social-links a {
+    color: #795548;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #C58A58;
+}
+
+/* 4. FAQ SECTION */
+.faq-section {
+    padding: 65px 7%;
+    background-color: #F5EBDD;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-item {
+    background-color: #FFFFFF;
+    border: 1px solid #C58A58;
+    padding: 18px 22px;
+}
+
+.faq-item summary {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #382820;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-item summary::after {
+    content: "+";
+    font-size: 20px;
+    color: #C58A58;
+    font-weight: bold;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #795548;
+    line-height: 1.7;
+    border-top: 1px solid #E9D8C5;
+    padding-top: 12px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #382820;
+    color: #F5EBDD;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 25px 7%;
+    text-align: left;
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-section h3 {
+    color: #C58A58;
+    margin-bottom: 5px;
+}
+
+.footer-section a {
+    color: #F5EBDD;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #C58A58;
+}
+
+.footer-bottom {
+    border-top: 1px solid #795548;
+    padding: 18px;
+    text-align: center;
+}
+
+.copyright {
+    margin-top: 10px;
+    color: #C58A58;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .navbar {
+        min-height: auto;
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+    .feedback-hero h1 {
+        font-size: 34px;
+    }
+
+    .reviews-grid,
+    .form-row,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
